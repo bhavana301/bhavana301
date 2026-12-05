@@ -4,7 +4,7 @@
 
 MS CS @ NYU (GPA 3.95) · B.Tech @ IIT Guwahati · New York · Open to full-time roles from 2027
 
-📫 bhavanaperuri801@gmail.com
+[LinkedIn](https://www.linkedin.com/in/bhavana-peruri/) · 📫 bhavanaperuri801@gmail.com
 
 ---
 
