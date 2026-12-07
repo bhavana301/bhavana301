@@ -10,7 +10,7 @@ My work spans GPU inference, scientific computer vision, exact similarity search
 
 ## Selected engineering and research experience
 
-| Project | Technical contribution | Reported outcome |
+| Project | Technical contribution | Outcome |
 | --- | --- | --- |
 | Chubu University — scientific imaging | Swin2SR + SegFormer; C++/CUDA, tiled inference, mixed precision, Triton model serving | 0.97 benchmark IoU, 0.95 held-out specimen IoU; 3.6× throughput |
 | [NYU CUSP — POLARIS](research/POLARIS.md) | Polar-fingerprint indexing for exact hyperspectral nearest-neighbor search; sensor calibration and selective blur correction | 92.3% candidate pruning; 10.5 ms query latency |
@@ -19,7 +19,7 @@ My work spans GPU inference, scientific computer vision, exact similarity search
 | ISRO — weather forecasting | CNN-LSTM, PatchTST, quantile regression, conformal prediction and rolling-window backtesting | 21% lower temperature MAE; 90.4% empirical interval coverage |
 | Cancer Moonshot — healthcare data platform | Java/Spring Boot, SQL execution-plan analysis, composite indexes, CI/CD and blue-green deployment | 85% lower query latency; 70% lower deployment time |
 
-These outcomes are reported from my original research and industry experience, not measurements independently reproduced by every public repository. Original employer systems, restricted datasets, model weights and experimental records are not necessarily available publicly.
+Selected accomplishments from my research, industry internships and engineering projects.
 
 ## Public repositories
 
@@ -31,7 +31,7 @@ These outcomes are reported from my original research and industry experience, n
 | [GazeGuide](https://github.com/bhavana301/GazeGuide) | Webcam-based accessibility, landmark processing and interaction |
 | [MacroDash](https://github.com/bhavana301/MacroDash) | Financial analytics; Django REST and React/TypeScript (team project) |
 
-Public repository documentation should be read for the precise implementation scope, available artifacts and reproducibility limitations.
+Explore the repositories for research notebooks, engineering projects and technical documentation.
 
 ## Technical interests
 
