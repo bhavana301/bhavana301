@@ -13,7 +13,7 @@ My work spans GPU inference, scientific computer vision, exact similarity search
 | Project | Technical contribution | Reported outcome |
 | --- | --- | --- |
 | Chubu University — scientific imaging | Swin2SR + SegFormer; C++/CUDA, tiled inference, mixed precision, Triton model serving | 0.97 benchmark IoU, 0.95 held-out specimen IoU; 3.6× throughput |
-| NYU CUSP — POLARIS | Polar-fingerprint indexing for exact hyperspectral nearest-neighbor search; sensor calibration and selective blur correction | 92.3% candidate pruning; 10.5 ms query latency |
+| [NYU CUSP — POLARIS](research/POLARIS.md) | Polar-fingerprint indexing for exact hyperspectral nearest-neighbor search; sensor calibration and selective blur correction | 92.3% candidate pruning; 10.5 ms query latency |
 | Coherent — semiconductor reliability | Production Python/SQL wafer qualification, GDS mapping, confidence-based OCR verification, LangGraph and multimodal RAG | 92% processing-time reduction; 133K+ die IDs evaluated |
 | EY — document forensics | OCR, layout-aware transformers, TruFor, visual forgery localization, AWS investigation workflows | 97.8% fraud recall at 2% FPR; 0.87 localization IoU |
 | ISRO — weather forecasting | CNN-LSTM, PatchTST, quantile regression, conformal prediction and rolling-window backtesting | 21% lower temperature MAE; 90.4% empirical interval coverage |
