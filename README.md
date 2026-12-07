@@ -1,27 +1,42 @@
-# Hi, I'm Bhavana 👋
+# Bhavana Peruri
 
-**ML engineer who ships production computer vision and AI systems** — from semiconductor fab automation to document forensics to GPU inference.
+**Machine learning systems · Computer vision · Software engineering**
 
-MS CS @ NYU (GPA 3.95) · B.Tech @ IIT Guwahati · New York · Open to full-time roles from 2027
+M.S. Computer Science, NYU Tandon (May 2027) · IIT Guwahati (2025) · New York
 
-[LinkedIn](https://www.linkedin.com/in/bhavana-peruri/) · 📫 bhavanaperuri801@gmail.com
+[LinkedIn](https://www.linkedin.com/in/bhavana-peruri/) · [Email](mailto:bhavanaperuri801@gmail.com)
 
----
+I work on the systems around machine learning: making predictions reliable, controlling inference cost, and turning experimental pipelines into usable software. My experience spans semiconductor reliability, scientific imaging, document forensics, forecasting, and data-intensive backend engineering.
 
-### What I've shipped
+## Selected public work
 
-- **Coherent** — Independently built the company's first automated wafer-qualification platform (computer vision + OCR + rules engine on MES). CRB/ECO-approved and running in production. **92% faster** processing, **100% die-ID recognition**, **<0.3% false accepts**.
-- **EY Forensics** — Multimodal document-forgery detection adopted by the forensics team. **97.8% fraud recall at 2% FPR**, **65% less** investigator review time.
-- **Chubu University** — Super-resolution + segmentation for mineral imagery; GPU inference with C++/CUDA and Triton. **3.6× throughput**, **57% lower p95 latency**.
-- **NYU CUSP** — POLARIS, a hyperspectral image search engine. **10.5 ms** exact nearest-neighbor queries with **92.3%** candidate pruning.
+| Project | Engineering focus | What to inspect |
+| --- | --- | --- |
+| [Coal & Mineral Segmentation](https://github.com/bhavana301/Coal-and-Mineral-Segmentation) | Scientific computer vision; Swin2SR, SegFormer, U-Net | Original research notebooks, segmentation evaluation, preprocessing |
+| [PromptPrint](https://github.com/bhavana301/PromtPrint) | LLM inference routing, caching, validation, and cost accounting | OpenAI-compatible gateway, deterministic execution paths, benchmark design; environmental estimates are modeled |
+| [Urban Traffic Flow Analysis](https://github.com/bhavana301/Urban-Traffic-Flow-Analysis) | Video analytics, vehicle detection and tracking, geometric calibration | YOLOv9 notebooks, trajectory extraction, traffic metrics |
+| [GazeGuide](https://github.com/bhavana301/GazeGuide) | Real-time webcam-based interaction and accessibility | Landmark processing, cursor smoothing, blink debouncing, calibration |
+| [MacroDash](https://github.com/bhavana301/MacroDash) | Full-stack financial analytics (NYU team project) | Django REST API, React/TypeScript frontend, market-data integration |
 
-*Employer code and data are proprietary — public repos rebuild the ideas on open data.*
+## Research and industry experience
 
----
+| Organization / project | Technical work |
+| --- | --- |
+| Coherent — semiconductor reliability | Production Python/SQL wafer qualification, microscope-image OCR, deterministic decision rules, auditability and release reporting |
+| NYU CUSP — POLARIS | Hyperspectral nearest-neighbor search, candidate pruning, sensor calibration and image-quality correction |
+| Chubu University — scientific imaging | Super-resolution and semantic segmentation; research notebooks are linked above |
+| EY — document forensics | Document manipulation detection, localization and investigation workflows |
+| ISRO — forecasting | Spatiotemporal forecasting using weather observations and satellite imagery |
+| Cancer Moonshot — healthcare data platform | Java/Spring Boot backend services, SQL query optimization and CI/CD |
 
-### Toolkit
+Industry and research experience is distinct from the public implementations above. The public repositories do not contain all original datasets, weights, employer systems or experimental records. Repository-specific results and limitations are documented where available.
 
-**ML / CV:** PyTorch · OpenCV · Transformers · SegFormer · scikit-learn  
-**GenAI:** LangGraph · RAG · LLM evaluation  
-**Inference:** CUDA · Triton · TensorRT · ONNX · vLLM  
-**Systems:** Python · C++ · SQL · FastAPI · Docker · AWS · PostgreSQL
+## Technical interests
+
+- Efficient inference, model evaluation, and ML systems
+- Computer vision, scientific imaging, and retrieval
+- Correctness, performance, reproducibility, and backend infrastructure
+
+Python · C++ · Java · SQL · PyTorch · OpenCV · FastAPI · Docker
+
+Open to full-time machine learning, AI systems and software engineering roles from May 2027.
