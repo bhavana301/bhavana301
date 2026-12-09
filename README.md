@@ -1,46 +1,41 @@
 # Bhavana Peruri
 
-Machine learning systems · Applied AI · Performance engineering
+**Machine learning systems · Inference engineering · Applied AI**
 
-M.S. Computer Science, NYU Tandon (May 2027) · GPA 3.95 · IIT Guwahati (2025)
+M.S. Computer Science, NYU Tandon — May 2027 · GPA 3.95 · IIT Guwahati
 
 [LinkedIn](https://www.linkedin.com/in/bhavana-peruri/) · [Email](mailto:bhavanaperuri801@gmail.com)
 
-My work spans GPU inference, scientific computer vision, exact similarity search, production reliability automation, and multimodal AI. I am particularly interested in the algorithms and infrastructure that determine whether an ML system is accurate, fast, and reliable under real workloads.
+I work on ML systems where computational constraints are part of the algorithm: exact search with fewer distance evaluations, high-resolution segmentation with bounded intermediate memory, and inference routing that accounts for the cost of failed generations.
 
-## Selected engineering and research experience
+## Start with the code
 
-| Project | Technical contribution | Outcome |
+| Project | What to inspect | Reproduce |
 | --- | --- | --- |
-| [Chubu University — scientific imaging](https://github.com/bhavana301/Coal-and-Mineral-Segmentation) | Swin2SR + SegFormer; C++/CUDA, tiled inference, mixed precision, Triton model serving | 0.97 benchmark IoU, 0.95 held-out specimen IoU; 3.6× throughput |
-| [NYU CUSP — POLARIS](research/POLARIS.md) | Polar-fingerprint indexing for exact hyperspectral nearest-neighbor search; sensor calibration and selective blur correction | 92.3% candidate pruning; 10.5 ms query latency |
-| [Coherent — semiconductor reliability](experience/coherent.md) | Production Python/SQL wafer qualification, GDS mapping, confidence-based OCR verification, LangGraph and multimodal RAG | 92% processing-time reduction; 133K+ die IDs evaluated |
-| [EY — document forensics](experience/ey.md) | OCR, layout-aware transformers, TruFor, visual forgery localization, AWS investigation workflows | 97.8% fraud recall at 2% FPR; 0.87 localization IoU |
-| [ISRO — weather forecasting](experience/isro.md) | CNN-LSTM, PatchTST, quantile regression, conformal prediction and rolling-window backtesting | 21% lower temperature MAE; 90.4% empirical interval coverage |
-| [Cancer Moonshot — healthcare data platform](experience/cancer-moonshot.md) | Java/Spring Boot, SQL execution-plan analysis, composite indexes, CI/CD and blue-green deployment | 85% lower query latency; 70% lower deployment time |
+| [PromptPrint](https://github.com/bhavana301/PromtPrint) | OpenAI-compatible gateway; deterministic execution, restricted caching, cascade calibration, quality–cost–latency policy selection | [Docker and local setup](https://github.com/bhavana301/PromtPrint#deploy-the-gateway) · [CI](https://github.com/bhavana301/PromtPrint/actions) |
+| [MineralVision](https://github.com/bhavana301/Coal-and-Mineral-Segmentation) | Swin2SR and SegFormer; streaming tiled inference, native CUDA mask decoding, specimen-level evaluation and Triton serving | [Tests and benchmark commands](https://github.com/bhavana301/Coal-and-Mineral-Segmentation#engineering-utilities) · [CI](https://github.com/bhavana301/Coal-and-Mineral-Segmentation/actions) |
+| [GazeGuide](https://github.com/bhavana301/GazeGuide) | Webcam-based interaction, blink debouncing, cursor smoothing and calibration | [Source and setup](https://github.com/bhavana301/GazeGuide) |
+| [Traffic analysis](https://github.com/bhavana301/Urban-Traffic-Flow-Analysis) | YOLOv9 detection, tracking, geometric calibration and trajectory analysis | [Research notebook](https://github.com/bhavana301/Urban-Traffic-Flow-Analysis) |
+| [MacroDash](https://github.com/bhavana301/MacroDash) | Financial analytics application with Django REST and React/TypeScript | NYU software engineering team project |
 
-Explore the linked engineering case studies and research projects for system design, technical contributions and outcomes.
+### Two engineering decisions worth exploring
 
-## Public repositories
+- **PromptPrint:** A cheap initial model can become expensive when its output triggers escalation. The offline policy optimizer therefore evaluates entire cascades, accounts for tail latency, and abstains when the calibration or selection evidence is insufficient. [Methodology](https://github.com/bhavana301/PromtPrint/blob/main/docs/pareto-routing.md).
+- **MineralVision:** A 4× spatial upscaling increases pixel count 16×. Streaming reconstruction and tile-local inference bound intermediate memory, with explicit context halos and numerical trade-offs. [Pipeline implementation](https://github.com/bhavana301/Coal-and-Mineral-Segmentation/blob/main/mineralvision/pipeline.py).
 
-| Repository | Engineering focus |
-| --- | --- |
-| [Coal & Mineral Segmentation](https://github.com/bhavana301/Coal-and-Mineral-Segmentation) | Scientific image segmentation and super-resolution; research notebooks and evaluation |
-| [PromptPrint](https://github.com/bhavana301/PromtPrint) | LLM routing, caching, deterministic execution paths and cost accounting; environmental estimates are modeled |
-| [Urban Traffic Flow Analysis](https://github.com/bhavana301/Urban-Traffic-Flow-Analysis) | Video analytics, vehicle detection, tracking and geometric calibration |
-| [GazeGuide](https://github.com/bhavana301/GazeGuide) | Webcam-based accessibility, landmark processing and interaction |
-| [MacroDash](https://github.com/bhavana301/MacroDash) | Financial analytics; Django REST and React/TypeScript (team project) |
+## Industry and research
 
-Explore the repositories for research notebooks, engineering projects and technical documentation.
+The following are historical project outcomes; linked case studies describe the work separately from public, reproducible implementations.
 
-## Technical interests
+| Experience | Technical contribution | Reported outcome |
+| --- | --- | --- |
+| [NYU CUSP — POLARIS](research/POLARIS.md) | Exact hyperspectral nearest-neighbor indexing and sensor-aware preprocessing | 92.3% candidate pruning; 10.5 ms query latency |
+| [Coherent — semiconductor reliability](experience/coherent.md) | Python/SQL wafer qualification, GDS mapping, OCR verification and multimodal investigation | 92% processing-time reduction; 133K+ die IDs |
+| [Chubu University — scientific imaging](https://github.com/bhavana301/Coal-and-Mineral-Segmentation) | Transformer segmentation and GPU inference | 0.95 held-out specimen IoU; 3.6× throughput |
+| [EY — document forensics](experience/ey.md) | Layout-aware transformers, forgery localization and investigation workflows | 97.8% fraud recall at 2% FPR |
+| [ISRO — weather forecasting](experience/isro.md) | Temporal forecasting, uncertainty quantification and rolling-window evaluation | 21% lower temperature MAE |
+| [Cancer Moonshot — healthcare data platform](experience/cancer-moonshot.md) | Java/Spring Boot, SQL indexing and deployment automation | 85% lower query latency |
 
-- Efficient model inference, GPU systems and performance evaluation
-- Computer vision, multimodal AI, retrieval and scientific computing
-- Reliable ML pipelines, backend infrastructure and reproducible experiments
+**Tools:** Python, C/C++, CUDA, Java, SQL, PyTorch, OpenCV, Transformers, NVIDIA Triton, ONNX, FastAPI, Docker, PostgreSQL.
 
-**Languages:** Python, C/C++, CUDA, Java, SQL, JavaScript
-
-**ML and systems:** PyTorch, OpenCV, Transformers, LangGraph, NVIDIA Triton, ONNX, FastAPI, Docker, PostgreSQL
-
-Open to full-time machine learning, applied AI, AI systems and software engineering roles from May 2027.
+Interested in full-time ML engineering, applied AI, inference infrastructure and software engineering roles starting May 2027.
