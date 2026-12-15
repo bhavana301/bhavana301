@@ -16,7 +16,7 @@ I work on ML systems where computational constraints are part of the algorithm: 
 | [MineralVision](https://github.com/bhavana301/Coal-and-Mineral-Segmentation) | Swin2SR and SegFormer; streaming tiled inference, native CUDA mask decoding, specimen-level evaluation and Triton serving | [Tests and benchmark commands](https://github.com/bhavana301/Coal-and-Mineral-Segmentation#engineering-utilities) · [CI](https://github.com/bhavana301/Coal-and-Mineral-Segmentation/actions) |
 | [GazeGuide](https://github.com/bhavana301/GazeGuide) | Webcam-based interaction, blink debouncing, cursor smoothing and calibration | [Source and setup](https://github.com/bhavana301/GazeGuide) |
 | [Traffic analysis](https://github.com/bhavana301/Urban-Traffic-Flow-Analysis) | YOLOv9 detection, homography calibration, global track association, speed and crossing headway | [Replay example](https://github.com/bhavana301/Urban-Traffic-Flow-Analysis#run-the-reproducible-example) · [CI](https://github.com/bhavana301/Urban-Traffic-Flow-Analysis/actions) |
-| [MacroDash](https://github.com/bhavana301/MacroDash) | Five-person NYU team app (Django REST, React/TypeScript). My part: API unit tests (97 passing in CI), Swagger/OpenAPI docs, TypeScript build fixes | Team project fork |
+| [MacroDash](https://github.com/bhavana301/MacroDash) | Five-person NYU team app (Django REST, React/TypeScript). My part: API unit test suite (97 tests), Swagger/OpenAPI docs, TypeScript build fixes | Team project fork |
 
 ### Two engineering decisions worth exploring
 
