@@ -16,7 +16,7 @@ I work on ML systems where computational constraints are part of the algorithm: 
 | [MineralVision](https://github.com/bhavana301/Coal-and-Mineral-Segmentation) | Swin2SR and SegFormer; streaming tiled inference, native CUDA mask decoding, specimen-level evaluation and Triton serving | [Tests and benchmark commands](https://github.com/bhavana301/Coal-and-Mineral-Segmentation#engineering-utilities) · [CI](https://github.com/bhavana301/Coal-and-Mineral-Segmentation/actions) |
 | [GazeGuide](https://github.com/bhavana301/GazeGuide) | Webcam-based interaction, blink debouncing, cursor smoothing and calibration | [Source and setup](https://github.com/bhavana301/GazeGuide) |
 | [Traffic analysis](https://github.com/bhavana301/Urban-Traffic-Flow-Analysis) | YOLOv9 detection, homography calibration, global track association, speed and crossing headway | [Replay example](https://github.com/bhavana301/Urban-Traffic-Flow-Analysis#run-the-reproducible-example) · [CI](https://github.com/bhavana301/Urban-Traffic-Flow-Analysis/actions) |
-| [MacroDash](https://github.com/bhavana301/MacroDash) | Five-person NYU team app (Django REST, React/TypeScript). My part: API unit test suite (97 tests), Swagger/OpenAPI docs, TypeScript build fixes | Team project fork |
+| [MacroDash](https://github.com/bhavana301/MacroDash) | Five-person NYU team app (Django REST, React/TypeScript). My part: API test suite (97 tests), Swagger/OpenAPI docs, MongoDB Atlas caching, TypeScript build fixes | Team project fork |
 
 ### Two engineering decisions worth exploring
 
@@ -36,6 +36,14 @@ The following are historical project outcomes; linked case studies describe the 
 | [ISRO — weather forecasting](experience/isro.md) | Temporal forecasting, uncertainty quantification and rolling-window evaluation | 21% lower temperature MAE |
 | [Cancer Moonshot — healthcare data platform](experience/cancer-moonshot.md) | Java/Spring Boot, SQL indexing and deployment automation | 85% lower query latency |
 
-**Tools:** Python, C/C++, CUDA, Java, SQL, PyTorch, OpenCV, Transformers, NVIDIA Triton, ONNX, FastAPI, Docker, PostgreSQL.
+## Toolkit
+
+| Area | Tools | In public code |
+| --- | --- | --- |
+| Inference and GPU | CUDA, ONNX, NVIDIA Triton, mixed precision, TensorRT, vLLM, GPU profiling | [MineralVision](https://github.com/bhavana301/Coal-and-Mineral-Segmentation): CUDA kernel, ONNX export, Triton config, fp16 tiled inference |
+| ML and vision | PyTorch, Hugging Face Transformers, SegFormer, Vision Transformers, OpenCV, scikit-learn, TensorFlow/Keras | MineralVision, [Traffic analysis](https://github.com/bhavana301/Urban-Traffic-Flow-Analysis), [GazeGuide](https://github.com/bhavana301/GazeGuide) |
+| GenAI and agents | LLMs, RAG, LangGraph, multimodal RAG, LLM evaluation | [PromptPrint](https://github.com/bhavana301/PromtPrint): model routing, quality checks, evaluation |
+| Backend and MLOps | FastAPI, Docker, PostgreSQL, CI/CD, Kubernetes, MLflow, Dagster, Kubeflow, Terraform, W&B, AWS Lambda, GCP | PromptPrint: FastAPI, Docker, CI; [MacroDash](https://github.com/bhavana301/MacroDash): Django REST, tests |
+| Languages | Python, C/C++, CUDA, Java, SQL, JavaScript | Python throughout; C++/CUDA in MineralVision |
 
 Interested in full-time ML engineering, applied AI, inference infrastructure and software engineering roles starting May 2027.
