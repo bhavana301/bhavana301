@@ -1,6 +1,8 @@
 # Semiconductor Reliability — Automated Wafer Qualification
 
-**Reliability and Data Analyst Intern · Coherent · May–August 2026**
+**Reliability and Data Analyst Intern · Coherent · May–August 2026 · Returning Spring 2027**
+
+Company code and data are proprietary and not published. This page describes the work and its reported outcomes.
 
 Production automation · Computer vision · Deterministic decision systems · Multimodal AI
 
